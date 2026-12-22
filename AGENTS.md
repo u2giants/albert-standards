@@ -30,6 +30,9 @@ Private historical network/database literals are preserved in [`infrastructure/p
 - **Backup / backrest system** → `backrest-wiz` repo (`hetzner-producer/`), incl. its `HANDOFF.md`.
 - **Host Ansible + CI build plan** → [`ansible/ANSIBLE-IMPLEMENTATION-PLAN.md`](ansible/ANSIBLE-IMPLEMENTATION-PLAN.md).
 - **Live server reference + "do not touch" rules** → [`infrastructure/CLAUDE.md`](infrastructure/CLAUDE.md).
+
+**Ask staff only in a shared group chat (owner rule, 2026-12-22).** An AI never messages a staff member privately. It asks in the Teams group with that person, Albert and Albert's Claude, named `<Name>+Claude+Albert`. This grants no permission to send. [Full rule](https://github.com/popcre/shared-db/blob/main/docs/business-rules/company-operations-and-systems-of-record.md#ops-10-ai-asks-staff-only-in-a-shared-group-chat).
+
 <!-- ansible-host-policy: managed rollout from u2giants/ansible -->
 ## Host / server changes — do NOT make them here
 
